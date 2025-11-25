@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background: #171717;
+    color: white;
+    padding: 14px 24px;
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 0;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    opacity: 0.8;
+}
+
+.menu {
+    position: relative;
+}
+
+.mega {
+    position: absolute;
+    left: 0;
+    top: 100%;
+    background: #2e2e2e;
+    padding: 24px;
+    width: 520px;
+    display: none;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.45);
+    color: white;
+    flex-direction: row;
+    gap: 20px;
+    animation: fadeIn 0.2s ease-out;
+}
+
+.menu:hover .mega {
+    display: flex;
+}
+
+.col {
+    flex: 1;
+}
+
+.col strong {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.col a {
+    display: block;
+    margin: 6px 0;
+    color: #ccc;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.col a:hover {
+    color: white;
+    transform: translateX(4px);
+}
+
+@media(max-width:900px){
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 16px;
+    }
+
+    nav a {
+        padding: 12px 0;
+        font-size: 17px;
+    }
+
+    .menu:hover .mega {
+        display: none;
+    }
+
+    .menu.active .mega {
+        display: flex !important;
+    }
+
+    .mega{
+        width:100%;
+        position:static;
+        flex-direction:column;
+        box-shadow:none;
+        border-radius:0;
+        padding:20px 0;
+        background: #171717;
+        margin-top: 8px;
+    }
+
+    .col{
+        width:100%;
+        margin-bottom: 20px;
+        padding: 0 20px;
+    }
+
+    .col a {
+        font-size: 16px;
+        padding: 5px 0;
+    }
+}
+
+@keyframes fadeIn{
+    from{ opacity:0; transform:translateY(6px); }
+    to{ opacity:1; transform:translateY(0); }
+}

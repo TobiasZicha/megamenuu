@@ -1,0 +1,50 @@
+
+<!doctype html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+<nav>
+    <div class="menu">
+        <a href="#">Produkty</a>
+        <div class="mega">
+            <div class="col">
+                <strong>Novinky</strong>
+                <a href="#">Nová kolekce</a>
+                <a href="#">Limitované edice</a>
+                <a href="#">Nejprodávanější</a>
+            </div>
+            <div class="col">
+                <strong>Kategorie</strong>
+                <a href="#">Oblečení</a>
+                <a href="#">Obuv</a>
+                <a href="#">Doplňky</a>
+            </div>
+            <div class="col">
+                <strong>Pro muže a ženy</strong>
+                <a href="#">Pánské</a>
+                <a href="#">Dámské</a>
+                <a href="#">Unisex</a>
+            </div>
+        </div>
+    </div>
+
+    <a href="#">O nás</a>
+    <a href="#">Kontakt</a>
+</nav>
+
+<script>
+    document.querySelector('.menu > a').addEventListener('click', function(e) {
+        e.preventDefault();
+        this.parentElement.classList.toggle('active');
+    });
+</script>
+
+</body>
+</html>
